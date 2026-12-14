@@ -154,7 +154,7 @@ A preliminary classification experiment using a scikit-learn pipeline:
 1. Clone the repository
    ```bash
    git clone https://github.com/Subhansubose03/Indian-Liver-Patient-EDA-.git
-   cd Indian-Liver-Patient-EDA
+   cd Indian-Liver-Patient-EDA-
    ```
 2. Install dependencies
    ```bash
@@ -162,6 +162,9 @@ A preliminary classification experiment using a scikit-learn pipeline:
    ```
 3. Place the dataset (`Indian Liver Patient Dataset (ILPD).csv`) in the project folder. The notebook originally loads it from an uploaded `archive.zip` in Google Colab, so update the file path in the loading cell if you run it locally.
 4. Open and run `Indian_Liver_Patient_EDA.ipynb`
+   ```bash
+   jupyter notebook Indian_Liver_Patient_EDA.ipynb
+   ```
 
 ---
 
