@@ -153,8 +153,8 @@ A preliminary classification experiment using a scikit-learn pipeline:
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/Subhansubose03/<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/Subhansubose03/Indian-Liver-Patient-EDA-.git
+   cd Indian-Liver-Patient-EDA
    ```
 2. Install dependencies
    ```bash
